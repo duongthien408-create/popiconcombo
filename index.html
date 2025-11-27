@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Start with a POP - POP Icon Combo</title>
+    <meta name="description" content="Thêm điểm nhấn vào bàn làm việc của bạn với Bộ đôi POP Icon Combo, một bàn phím và chuột không dây thời trang, nhỏ gọn và có thể tùy chỉnh.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Start with a POP - POP Icon Combo">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.popiconcombo.com">
+    <meta property="og:image" content="https://static.ladipage.net/67039600e73db90074ad7885/thumb-20241020034036-dknin.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://static.ladipage.net/67039600e73db90074ad7885/favicon-20241020033801-jz-sa.ico">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* ===== Reset ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 14px;
+            line-height: 1.6;
+            color: #05224a;
+            background: #fff;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== Buttons ===== */
+        .btn {
+            display: inline-block;
+            padding: 12px 32px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 14px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: none;
+        }
+
+        .btn-dark {
+            background: #000;
+            color: #fff;
+        }
+
+        .btn-dark:hover {
+            background: #333;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #000;
+            border: 2px solid #1c00c2;
+        }
+
+        .btn-outline:hover {
+            background: #1c00c2;
+            color: #fff;
+        }
+
+        /* ===== HEADER - Fixed ===== */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+            max-width: 960px;
+            margin: 0 auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+        .logo img {
+            height: 45px;
+        }
+
+        .nav-menu ul {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-menu a {
+            font-size: 14px;
+            font-weight: 600;
+            color: #05224a;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #00a99d;
+        }
+
+        .header-buttons {
+            display: flex;
+            gap: 12px;
+        }
+
+        .header-buttons .btn {
+            padding: 10px 24px;
+            font-size: 13px;
+        }
+
+        /* ===== SECTION 1: HERO ===== */
+        .hero-section {
+            background: linear-gradient(180deg, #eed5fe 0%, #fcfbff 100%);
+            min-height: 100vh;
+            padding-top: 100px;
+            padding-bottom: 60px;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            min-height: calc(100vh - 200px);
+        }
+
+        .hero-text h1 {
+            font-size: 64px;
+            font-weight: 800;
+            line-height: 1.1;
+            color: #05224a;
+            margin-bottom: 24px;
+        }
+
+        .hero-text p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #05224a;
+            margin-bottom: 32px;
+            max-width: 400px;
+        }
+
+        .hero-image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-image img {
+            max-width: 500px;
+            width: 100%;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Scroll Indicator */
+        .scroll-indicator {
+            text-align: center;
+            padding-top: 40px;
+        }
+
+        .mouse-icon {
+            width: 24px;
+            height: 38px;
+            border: 2px solid #05224a;
+            border-radius: 12px;
+            margin: 0 auto 10px;
+            position: relative;
+        }
+
+        .mouse-icon::before {
+            content: '';
+            width: 4px;
+            height: 8px;
+            background: #05224a;
+            border-radius: 2px;
+            position: absolute;
+            top: 6px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: scroll-anim 2s infinite;
+        }
+
+        @keyframes scroll-anim {
+            0% { opacity: 1; top: 6px; }
+            100% { opacity: 0; top: 18px; }
+        }
+
+        .scroll-indicator span {
+            font-size: 12px;
+            color: #05224a;
+        }
+
+        /* ===== SECTION 2: VIDEO ===== */
+        .video-section {
+            background: #1a1a2e;
+            padding: 80px 0;
+        }
+
+        .video-wrapper {
+            position: relative;
+            max-width: 850px;
+            margin: 0 auto;
+            border-radius: 16px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+        }
+
+        .video-wrapper img {
+            width: 100%;
+            display: block;
+        }
+
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 70px;
+            height: 70px;
+            background: rgba(255,255,255,0.95);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s;
+        }
+
+        .play-btn::after {
+            content: '';
+            width: 0;
+            height: 0;
+            border-left: 22px solid #00a99d;
+            border-top: 13px solid transparent;
+            border-bottom: 13px solid transparent;
+            margin-left: 6px;
+        }
+
+        .video-wrapper:hover .play-btn {
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        /* ===== SECTION 3: PRODUCTS ===== */
+        .products-section {
+            background: #fff;
+            padding: 80px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #05224a;
+            margin-bottom: 12px;
+        }
+
+        .section-header p {
+            font-size: 16px;
+            color: #666;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .product-card {
+            background: #f5f5f5;
+            border-radius: 24px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .product-card .product-img {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+        }
+
+        .product-card .product-img img {
+            max-height: 180px;
+            max-width: 100%;
+            object-fit: contain;
+        }
+
+        .product-card h3 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #05224a;
+            margin-bottom: 10px;
+        }
+
+        .product-card .desc {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 16px;
+            line-height: 1.6;
+        }
+
+        .product-card .price {
+            margin-bottom: 20px;
+        }
+
+        .product-card .current-price {
+            font-size: 26px;
+            font-weight: 800;
+            color: #00a99d;
+        }
+
+        .product-card .old-price {
+            font-size: 16px;
+            color: #999;
+            text-decoration: line-through;
+            margin-left: 10px;
+        }
+
+        /* ===== SECTION 4: FEATURES ===== */
+        .features-section {
+            background: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .feature-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .feature-card .icon {
+            width: 60px;
+            height: 60px;
+            margin: 0 auto 20px;
+        }
+
+        .feature-card .icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .feature-card h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: #05224a;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 13px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* ===== SECTION 5: GALLERY ===== */
+        .gallery-section {
+            background: linear-gradient(180deg, #1a1a2e 0%, #16213e 100%);
+            padding: 80px 0;
+        }
+
+        .gallery-section .section-header h2 {
+            color: #fff;
+        }
+
+        .gallery-section .section-header p {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(2, 200px);
+            gap: 12px;
+        }
+
+        .gallery-item {
+            border-radius: 12px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-item.large {
+            grid-column: span 2;
+            grid-row: span 2;
+        }
+
+        /* ===== SECTION 6: COLORS ===== */
+        .colors-section {
+            background: #fff;
+            padding: 80px 0;
+        }
+
+        .colors-grid {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .color-item {
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .color-item:hover {
+            transform: scale(1.08);
+        }
+
+        .color-item .color-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+            border: 4px solid transparent;
+            transition: border-color 0.3s;
+        }
+
+        .color-item.active .color-img {
+            border-color: #00a99d;
+        }
+
+        .color-item .color-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .color-item .color-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: #05224a;
+        }
+
+        /* ===== SECTION 7: ECO ===== */
+        .eco-section {
+            background: linear-gradient(180deg, #e8f5e9 0%, #c8e6c9 100%);
+            padding: 80px 0;
+        }
+
+        .eco-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .eco-text h2 {
+            font-size: 36px;
+            font-weight: 800;
+            color: #05224a;
+            margin-bottom: 20px;
+        }
+
+        .eco-text p {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .eco-badges {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .eco-badge {
+            text-align: center;
+        }
+
+        .eco-badge img {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 8px;
+        }
+
+        .eco-badge span {
+            display: block;
+            font-size: 11px;
+            color: #555;
+            max-width: 80px;
+        }
+
+        .eco-image img {
+            max-width: 100%;
+            border-radius: 16px;
+        }
+
+        /* ===== SECTION 8: SPECS ===== */
+        .specs-section {
+            background: #2c3e50;
+            padding: 80px 0;
+            color: #fff;
+        }
+
+        .specs-section .section-header h2 {
+            color: #fff;
+        }
+
+        .specs-section .section-header p {
+            color: rgba(255,255,255,0.7);
+        }
+
+        .specs-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 40px;
+        }
+
+        .spec-tab {
+            background: rgba(255,255,255,0.1);
+            color: #fff;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .spec-tab:hover,
+        .spec-tab.active {
+            background: #00a99d;
+        }
+
+        .spec-panel {
+            display: none;
+        }
+
+        .spec-panel.active {
+            display: block;
+        }
+
+        .specs-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 16px;
+        }
+
+        .spec-item {
+            background: rgba(255,255,255,0.05);
+            padding: 20px;
+            border-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .spec-item .label {
+            color: rgba(255,255,255,0.7);
+            font-size: 13px;
+        }
+
+        .spec-item .value {
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        /* ===== SECTION 9: CTA ===== */
+        .cta-section {
+            background: linear-gradient(135deg, #00a99d 0%, #00c9b7 100%);
+            padding: 80px 0;
+            text-align: center;
+            color: #fff;
+        }
+
+        .cta-section h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+
+        .cta-section > .container > p {
+            font-size: 18px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .cta-products {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .cta-product {
+            background: rgba(255,255,255,0.15);
+            padding: 24px;
+            border-radius: 16px;
+            min-width: 180px;
+        }
+
+        .cta-product img {
+            height: 80px;
+            margin: 0 auto 12px;
+            object-fit: contain;
+        }
+
+        .cta-product h3 {
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+
+        .cta-product .price {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .cta-symbol {
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        .cta-total {
+            background: #fff;
+            color: #05224a;
+            padding: 24px;
+            border-radius: 16px;
+            min-width: 180px;
+            position: relative;
+        }
+
+        .cta-total .label {
+            font-size: 12px;
+            color: #666;
+        }
+
+        .cta-total .combo-price {
+            font-size: 26px;
+            font-weight: 800;
+            color: #00a99d;
+        }
+
+        .cta-total .original {
+            font-size: 14px;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .cta-total .badge {
+            position: absolute;
+            top: -10px;
+            right: -10px;
+            background: #ff4444;
+            color: #fff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .btn-cta {
+            background: #fff;
+            color: #00a99d;
+            padding: 16px 40px;
+            font-size: 16px;
+            font-weight: 700;
+            border-radius: 30px;
+            transition: all 0.3s;
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        /* ===== SECTION 10: CONTACT ===== */
+        .contact-section {
+            background: #f8f9fa;
+            padding: 80px 0;
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        .contact-info h2 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #05224a;
+            margin-bottom: 12px;
+        }
+
+        .contact-info > p {
+            color: #666;
+            margin-bottom: 24px;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 14px;
+        }
+
+        .contact-item .icon {
+            font-size: 20px;
+        }
+
+        .contact-form {
+            background: #fff;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #00a99d;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: #000;
+            color: #fff;
+            padding: 14px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn-submit:hover {
+            background: #333;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: #1a1a2e;
+            color: #fff;
+            padding: 50px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand img {
+            height: 36px;
+            margin-bottom: 16px;
+        }
+
+        .footer-brand p {
+            color: rgba(255,255,255,0.6);
+            font-size: 13px;
+            line-height: 1.7;
+            margin-bottom: 16px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 12px;
+        }
+
+        .social-links a {
+            width: 36px;
+            height: 36px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+
+        .social-links a:hover {
+            background: #00a99d;
+        }
+
+        .social-links svg {
+            width: 16px;
+            height: 16px;
+        }
+
+        .footer-links h4 {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.6);
+            font-size: 13px;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #00a99d;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .footer-bottom p {
+            color: rgba(255,255,255,0.5);
+            font-size: 13px;
+        }
+
+        /* ===== MODAL ===== */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            max-width: 850px;
+            width: 90%;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: -45px;
+            right: 0;
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 36px;
+            cursor: pointer;
+        }
+
+        .modal-content iframe {
+            width: 100%;
+            aspect-ratio: 16/9;
+            border: none;
+            border-radius: 12px;
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 992px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-text h1 {
+                font-size: 48px;
+            }
+
+            .hero-text p {
+                max-width: 100%;
+            }
+
+            .hero-image {
+                order: -1;
+            }
+
+            .hero-image img {
+                max-width: 400px;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .specs-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .eco-content {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-menu,
+            .header-buttons {
+                display: none;
+            }
+
+            .hero-text h1 {
+                font-size: 36px;
+            }
+
+            .section-header h2 {
+                font-size: 28px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: auto;
+            }
+
+            .gallery-item.large {
+                grid-column: span 2;
+                grid-row: span 1;
+            }
+
+            .colors-grid {
+                gap: 20px;
+            }
+
+            .color-item .color-img {
+                width: 100px;
+                height: 100px;
+            }
+
+            .cta-section h2 {
+                font-size: 26px;
+            }
+
+            .cta-products {
+                flex-direction: column;
+            }
+
+            .cta-symbol {
+                display: none;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .social-links {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-text h1 {
+                font-size: 28px;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .specs-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .spec-item {
+                flex-direction: column;
+                text-align: center;
+                gap: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <img src="https://w.ladicdn.com/s500x350/67039600e73db90074ad7885/logo-20241007080722-yufbo.png" alt="Logitech">
+            </a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#products">Sản phẩm</a></li>
+                    <li><a href="#features">Tính năng</a></li>
+                    <li><a href="#gallery">Bộ sưu tập</a></li>
+                    <li><a href="#specs">Thông số</a></li>
+                </ul>
+            </nav>
+            <div class="header-buttons">
+                <a href="#buy" class="btn btn-dark">MUA NGAY</a>
+                <a href="#features" class="btn btn-outline">TÌM HIỂU THÊM</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECTION 1: HERO -->
+    <section class="hero-section" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text fade-in">
+                    <h1>Start with<br>a POP</h1>
+                    <p>Thêm điểm nhấn vào bàn làm việc của bạn với Bộ đôi POP Icon Combo, một bàn phím và chuột không dây thời trang, nhỏ gọn và có thể tùy chỉnh, với các Phím thao tác và Nút thao tác, gõ thoải mái và cuộn nhanh.</p>
+                    <a href="#products" class="btn btn-dark">KHÁM PHÁ NGAY</a>
+                </div>
+                <div class="hero-image fade-in">
+                    <img src="https://w.ladicdn.com/s850x850/67039600e73db90074ad7885/keyboard-20241010072016-wq0nc.png" alt="POP Keys">
+                </div>
+            </div>
+            <div class="scroll-indicator fade-in">
+                <div class="mouse-icon"></div>
+                <span>Cuộn xuống</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: VIDEO -->
+    <section class="video-section" id="video">
+        <div class="container">
+            <div class="video-wrapper fade-in" onclick="openVideo()">
+                <img src="https://w.ladicdn.com/s899x505/67039600e73db90074ad7885/thumb-16-9-copy-20241025091958-bwl4e.jpg" alt="Video">
+                <div class="play-btn"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: PRODUCTS -->
+    <section class="products-section" id="products">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Bộ sưu tập POP Icon</h2>
+                <p>Lựa chọn sản phẩm phù hợp với phong cách của bạn</p>
+            </div>
+            <div class="products-grid">
+                <div class="product-card fade-in">
+                    <div class="product-img">
+                        <img src="https://w.ladicdn.com/s850x850/67039600e73db90074ad7885/pop-keys-702x459-20241020032756-ivfye.png" alt="POP Keys">
+                    </div>
+                    <h3>POP Keys</h3>
+                    <p class="desc">Bàn phím cơ không dây với thiết kế retro và các phím emoji tùy chỉnh</p>
+                    <div class="price">
+                        <span class="current-price">1.990.000đ</span>
+                        <span class="old-price">2.490.000đ</span>
+                    </div>
+                    <a href="#buy" class="btn btn-dark">MUA NGAY</a>
+                </div>
+                <div class="product-card fade-in">
+                    <div class="product-img">
+                        <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/mouse-02-20241010072048-wellb.png" alt="POP Mouse">
+                    </div>
+                    <h3>POP Mouse</h3>
+                    <p class="desc">Chuột không dây với nút emoji và thiết kế thời trang phong cách POP</p>
+                    <div class="price">
+                        <span class="current-price">890.000đ</span>
+                        <span class="old-price">1.190.000đ</span>
+                    </div>
+                    <a href="#buy" class="btn btn-dark">MUA NGAY</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: FEATURES -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Tính năng nổi bật</h2>
+                <p>Khám phá những điểm đặc biệt của POP Icon Combo</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card fade-in">
+                    <div class="icon">
+                        <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-bluetooth-20241007085142-e0nqb.webp" alt="Bluetooth">
+                    </div>
+                    <h3>Kết nối Bluetooth</h3>
+                    <p>Kết nối với 3 thiết bị cùng lúc, chuyển đổi dễ dàng chỉ với một nút bấm</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="icon">
+                        <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-pin-20241007085142-2d8lt.webp" alt="Pin">
+                    </div>
+                    <h3>Pin siêu bền</h3>
+                    <p>Lên đến 3 năm sử dụng với bàn phím, 2 năm với chuột - không lo hết pin</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="icon">
+                        <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-cong-tac-co-20241007085142-xbbpq.webp" alt="Mechanical">
+                    </div>
+                    <h3>Công tắc cơ</h3>
+                    <p>Cảm giác gõ phím thoải mái với công tắc Brown Tactile êm ái</p>
+                </div>
+                <div class="feature-card fade-in">
+                    <div class="icon">
+                        <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-emoji-20241007085142-xz2_m.webp" alt="Emoji">
+                    </div>
+                    <h3>Phím Emoji</h3>
+                    <p>4 phím emoji có thể tùy chỉnh theo sở thích và cá tính của bạn</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: GALLERY -->
+    <section class="gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Bộ sưu tập hình ảnh</h2>
+                <p>Khám phá vẻ đẹp của POP Icon trong mọi góc nhìn</p>
+            </div>
+            <div class="gallery-grid fade-in">
+                <div class="gallery-item large">
+                    <img src="https://w.ladicdn.com/s900x950/67039600e73db90074ad7885/story-04-20241020033444-0hjrz.jpg" alt="Gallery">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/1-20241104051545-stlw7.jpg" alt="Gallery">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/5-20241104051546-wtxhd.jpg" alt="Gallery">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/4-20241104051545-4gowf.jpg" alt="Gallery">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/8-20241104051546-g1wuw.jpg" alt="Gallery">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/3-20241104051545-fzzkn.jpg" alt="Gallery">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/6-20241104051546-pvhy8.jpg" alt="Gallery">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: COLORS -->
+    <section class="colors-section" id="colors">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>5 Màu sắc tuyệt đẹp</h2>
+                <p>Chọn màu yêu thích để thể hiện phong cách riêng của bạn</p>
+            </div>
+            <div class="colors-grid fade-in">
+                <div class="color-item active">
+                    <div class="color-img">
+                        <img src="https://w.ladicdn.com/s400x400/67039600e73db90074ad7885/square-8-20241025093121-llosf.jpg" alt="Heartbreaker Rose">
+                    </div>
+                    <span class="color-name">Heartbreaker Rose</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-img">
+                        <img src="https://w.ladicdn.com/s400x400/67039600e73db90074ad7885/square-7-20241025093121-_sdr9.jpg" alt="Dreamy Lilac">
+                    </div>
+                    <span class="color-name">Dreamy Lilac</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-img">
+                        <img src="https://w.ladicdn.com/s400x400/67039600e73db90074ad7885/square-6-20241025093121-7bdbc.jpg" alt="Fresh Mint">
+                    </div>
+                    <span class="color-name">Fresh Mint</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-img">
+                        <img src="https://w.ladicdn.com/s400x400/67039600e73db90074ad7885/square-5-20241025093120-zcuyy.jpg" alt="Daydream">
+                    </div>
+                    <span class="color-name">Daydream</span>
+                </div>
+                <div class="color-item">
+                    <div class="color-img">
+                        <img src="https://w.ladicdn.com/s400x400/67039600e73db90074ad7885/story-10-20241020033432-mow4u.jpg" alt="Cosmos">
+                    </div>
+                    <span class="color-name">Cosmos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: ECO -->
+    <section class="eco-section" id="eco">
+        <div class="container">
+            <div class="eco-content">
+                <div class="eco-text fade-in">
+                    <h2>Thiết kế bền vững</h2>
+                    <p>POP Icon Combo được thiết kế với cam kết bảo vệ môi trường. Sử dụng nhựa tái chế và vật liệu có nguồn gốc bền vững, sản phẩm được chứng nhận trung hòa carbon - mang đến sự yên tâm cho bạn khi sử dụng.</p>
+                    <div class="eco-badges">
+                        <div class="eco-badge">
+                            <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-duoc-chung-nhan-trung-hoa-carbon-20241007085150-o_jnq.webp" alt="Carbon Neutral">
+                            <span>Trung hòa Carbon</span>
+                        </div>
+                        <div class="eco-badge">
+                            <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-dong-goi-co-trach-nhiem-20241007085150-tznhm.webp" alt="Packaging">
+                            <span>Đóng gói có trách nhiệm</span>
+                        </div>
+                        <div class="eco-badge">
+                            <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-nhom-co-ham-luong-carbon-thap-20241007085150-vkoaq.webp" alt="Low Carbon">
+                            <span>Nhôm carbon thấp</span>
+                        </div>
+                        <div class="eco-badge">
+                            <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-nhua-tai-che-20241007085150-tjjvy.webp" alt="Recycled">
+                            <span>Nhựa tái chế</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="eco-image fade-in">
+                    <img src="https://w.ladicdn.com/s950x850/67039600e73db90074ad7885/picture1-20241007082247-k5zts.png" alt="Eco">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: SPECS -->
+    <section class="specs-section" id="specs">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Thông số kỹ thuật</h2>
+                <p>Công nghệ tiên tiến trong thiết kế nhỏ gọn</p>
+            </div>
+            <div class="specs-tabs fade-in">
+                <button class="spec-tab active" data-tab="keyboard">POP Keys</button>
+                <button class="spec-tab" data-tab="mouse">POP Mouse</button>
+            </div>
+            <div class="specs-content fade-in">
+                <div class="spec-panel active" id="keyboard-specs">
+                    <div class="specs-grid">
+                        <div class="spec-item">
+                            <span class="label">Kích thước</span>
+                            <span class="value">321 x 138 x 35 mm</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">Trọng lượng</span>
+                            <span class="value">780g (có pin)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">Loại Switch</span>
+                            <span class="value">Brown Tactile</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">Kết nối</span>
+                            <span class="value">Bluetooth, Logi Bolt</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">Pin</span>
+                            <span class="value">2 pin AAA (3 năm)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">Số phím</span>
+                            <span class="value">75 + 4 emoji</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="spec-panel" id="mouse-specs">
+                    <div class="specs-grid">
+                        <div class="spec-item">
+                            <span class="label">Kích thước</span>
+                            <span class="value">108 x 59 x 35 mm</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">Trọng lượng</span>
+                            <span class="value">83g (có pin)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">DPI</span>
+                            <span class="value">1000 - 4000</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">Kết nối</span>
+                            <span class="value">Bluetooth, Logi Bolt</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">Pin</span>
+                            <span class="value">1 pin AA (2 năm)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="label">Nút</span>
+                            <span class="value">4 nút + Scroll</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9: CTA -->
+    <section class="cta-section" id="buy">
+        <div class="container">
+            <h2 class="fade-in">Sẵn sàng POP up bàn làm việc?</h2>
+            <p class="fade-in">Đặt hàng ngay hôm nay và nhận ưu đãi giảm 20% cho combo!</p>
+            <div class="cta-products fade-in">
+                <div class="cta-product">
+                    <img src="https://w.ladicdn.com/s850x850/67039600e73db90074ad7885/pop-keys-702x459-20241020032756-ivfye.png" alt="POP Keys">
+                    <h3>POP Keys</h3>
+                    <p class="price">1.990.000đ</p>
+                </div>
+                <span class="cta-symbol">+</span>
+                <div class="cta-product">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/mouse-02-20241010072048-wellb.png" alt="POP Mouse">
+                    <h3>POP Mouse</h3>
+                    <p class="price">890.000đ</p>
+                </div>
+                <span class="cta-symbol">=</span>
+                <div class="cta-total">
+                    <span class="label">Combo</span>
+                    <p class="combo-price">2.304.000đ</p>
+                    <p class="original">2.880.000đ</p>
+                    <span class="badge">-20%</span>
+                </div>
+            </div>
+            <a href="#contact" class="btn-cta fade-in">MUA COMBO - TIẾT KIỆM 576.000đ</a>
+        </div>
+    </section>
+
+    <!-- SECTION 10: CONTACT -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info fade-in">
+                    <h2>Liên hệ với chúng tôi</h2>
+                    <p>Có câu hỏi về sản phẩm? Đội ngũ hỗ trợ sẵn sàng giúp đỡ bạn!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <span class="icon">📞</span>
+                            <span>1900 1234</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📧</span>
+                            <span>support@popiconcombo.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon">📍</span>
+                            <span>123 Nguyễn Huệ, Quận 1, TP.HCM</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form fade-in" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Họ và tên *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Email *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" placeholder="Số điện thoại *" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Nội dung tin nhắn" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">GỬI TIN NHẮN</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="https://w.ladicdn.com/s500x350/67039600e73db90074ad7885/logo-20241007080722-yufbo.png" alt="Logitech">
+                    <p>Thêm màu sắc và cá tính vào không gian làm việc với bộ đôi bàn phím và chuột thời trang nhất.</p>
+                    <div class="social-links">
+                        <a href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                        <a href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                        <a href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Sản phẩm</h4>
+                    <ul>
+                        <li><a href="#">POP Keys</a></li>
+                        <li><a href="#">POP Mouse</a></li>
+                        <li><a href="#">POP Combo</a></li>
+                        <li><a href="#">Phụ kiện</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Hỗ trợ</h4>
+                    <ul>
+                        <li><a href="#">Hướng dẫn sử dụng</a></li>
+                        <li><a href="#">Câu hỏi thường gặp</a></li>
+                        <li><a href="#">Bảo hành</a></li>
+                        <li><a href="#">Liên hệ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Công ty</h4>
+                    <ul>
+                        <li><a href="#">Về chúng tôi</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Tuyển dụng</a></li>
+                        <li><a href="#">Đối tác</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 POP Icon Combo. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal" id="videoModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeVideo()">&times;</button>
+            <iframe id="youtubeVideo" src="" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script>
+        // Scroll animations
+        const fadeEls = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+        fadeEls.forEach(el => observer.observe(el));
+
+        // Video modal
+        function openVideo() {
+            document.getElementById('videoModal').classList.add('active');
+            document.getElementById('youtubeVideo').src = 'https://www.youtube.com/embed/NMRrPzWRLfI?autoplay=1';
+            document.body.style.overflow = 'hidden';
+        }
+        function closeVideo() {
+            document.getElementById('videoModal').classList.remove('active');
+            document.getElementById('youtubeVideo').src = '';
+            document.body.style.overflow = '';
+        }
+        document.getElementById('videoModal').addEventListener('click', function(e) {
+            if (e.target === this) closeVideo();
+        });
+
+        // Specs tabs
+        document.querySelectorAll('.spec-tab').forEach(tab => {
+            tab.addEventListener('click', function() {
+                document.querySelectorAll('.spec-tab').forEach(t => t.classList.remove('active'));
+                document.querySelectorAll('.spec-panel').forEach(p => p.classList.remove('active'));
+                this.classList.add('active');
+                document.getElementById(this.dataset.tab + '-specs').classList.add('active');
+            });
+        });
+
+        // Color selector
+        document.querySelectorAll('.color-item').forEach(item => {
+            item.addEventListener('click', function() {
+                document.querySelectorAll('.color-item').forEach(i => i.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+
+        // Form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Cảm ơn bạn! Chúng tôi sẽ liên hệ sớm nhất.');
+            this.reset();
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

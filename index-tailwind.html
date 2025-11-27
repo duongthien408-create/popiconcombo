@@ -1,0 +1,1724 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POP Icon Combo | Logitech - Thêm màu sắc cho cuộc sống</title>
+    <meta name="description" content="Bộ đôi bàn phím cơ và chuột không dây POP Icon Combo - Thiết kế retro, màu sắc rực rỡ, tùy chỉnh theo phong cách của bạn.">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pop-purple': '#8B5CF6',
+                        'pop-pink': '#EC4899',
+                        'pop-mint': '#10B981',
+                        'pop-yellow': '#F59E0B',
+                        'pop-blue': '#3B82F6',
+                        'pop-coral': '#F97316',
+                        'dark': '#0F172A',
+                        'darker': '#020617',
+                    },
+                    fontFamily: {
+                        'display': ['Space Grotesk', 'system-ui', 'sans-serif'],
+                        'body': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'float-slow': 'float 8s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'gradient': 'gradient 8s ease infinite',
+                        'slide-up': 'slideUp 0.5s ease-out',
+                        'slide-down': 'slideDown 0.3s ease-out',
+                        'fade-in': 'fadeIn 0.6s ease-out',
+                        'scale-in': 'scaleIn 0.4s ease-out',
+                        'bounce-soft': 'bounceSoft 2s infinite',
+                        'spin-slow': 'spin 20s linear infinite',
+                        'shimmer': 'shimmer 2s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-20px) rotate(2deg)' },
+                        },
+                        gradient: {
+                            '0%, 100%': { backgroundPosition: '0% 50%' },
+                            '50%': { backgroundPosition: '100% 50%' },
+                        },
+                        slideUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        slideDown: {
+                            '0%': { opacity: '0', transform: 'translateY(-10px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        scaleIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.9)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' },
+                        },
+                        bounceSoft: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' },
+                        },
+                    },
+                    backgroundSize: {
+                        '300%': '300%',
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="https://static.ladipage.net/67039600e73db90074ad7885/favicon-20241020033801-jz-sa.ico">
+
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #1e293b; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #8B5CF6, #EC4899); border-radius: 4px; }
+
+        /* Gradient text */
+        .gradient-text {
+            background: linear-gradient(135deg, #8B5CF6 0%, #EC4899 50%, #F59E0B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Animated gradient background */
+        .gradient-bg {
+            background: linear-gradient(-45deg, #0F172A, #1e1b4b, #312e81, #1e1b4b, #0F172A);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+
+        /* Glass morphism */
+        .glass {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Glow effects */
+        .glow-purple { box-shadow: 0 0 60px rgba(139, 92, 246, 0.3); }
+        .glow-pink { box-shadow: 0 0 60px rgba(236, 72, 153, 0.3); }
+        .glow-mint { box-shadow: 0 0 60px rgba(16, 185, 129, 0.3); }
+
+        /* Card hover effect */
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 25px 50px -12px rgba(139, 92, 246, 0.25);
+        }
+
+        /* Shimmer effect for buttons */
+        .shimmer {
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            background-size: 200% 100%;
+        }
+
+        /* Noise texture overlay */
+        .noise::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%' height='100%' filter='url(%23noise)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+
+        /* Reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Color card active state */
+        .color-card.active {
+            transform: scale(1.1);
+        }
+        .color-card.active .color-ring {
+            opacity: 1;
+        }
+
+        /* Tab active state */
+        .tab-btn.active {
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+            color: white;
+        }
+
+        /* Custom checkbox */
+        .custom-checkbox:checked {
+            background: linear-gradient(135deg, #8B5CF6, #EC4899);
+        }
+
+        /* Marquee animation */
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 30s linear infinite;
+        }
+
+        /* Blob shapes */
+        .blob {
+            border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+            animation: blob 8s ease-in-out infinite;
+        }
+        @keyframes blob {
+            0%, 100% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+            25% { border-radius: 58% 42% 75% 25% / 76% 46% 54% 24%; }
+            50% { border-radius: 50% 50% 33% 67% / 55% 27% 73% 45%; }
+            75% { border-radius: 33% 67% 58% 42% / 63% 68% 32% 37%; }
+        }
+    </style>
+</head>
+<body class="font-body bg-darker text-white overflow-x-hidden">
+
+    <!-- ========== HEADER ========== -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center group">
+                    <img src="https://w.ladicdn.com/s500x350/67039600e73db90074ad7885/logo-20241007080722-yufbo.png"
+                         alt="Logitech"
+                         class="h-10 group-hover:scale-105 transition-transform brightness-0 invert">
+                </a>
+
+                <!-- Nav Desktop -->
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="#products" class="text-sm font-medium text-gray-300 hover:text-white transition-colors relative group">
+                        Sản phẩm
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-pop-purple to-pop-pink group-hover:w-full transition-all"></span>
+                    </a>
+                    <a href="#features" class="text-sm font-medium text-gray-300 hover:text-white transition-colors relative group">
+                        Tính năng
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-pop-purple to-pop-pink group-hover:w-full transition-all"></span>
+                    </a>
+                    <a href="#gallery" class="text-sm font-medium text-gray-300 hover:text-white transition-colors relative group">
+                        Bộ sưu tập
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-pop-purple to-pop-pink group-hover:w-full transition-all"></span>
+                    </a>
+                    <a href="#specs" class="text-sm font-medium text-gray-300 hover:text-white transition-colors relative group">
+                        Thông số
+                        <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-pop-purple to-pop-pink group-hover:w-full transition-all"></span>
+                    </a>
+                </nav>
+
+                <!-- CTA Buttons -->
+                <div class="hidden lg:flex items-center gap-4">
+                    <a href="#contact" class="text-sm font-medium text-gray-300 hover:text-white transition-colors">
+                        Liên hệ
+                    </a>
+                    <a href="#buy" class="relative group px-6 py-2.5 rounded-full bg-gradient-to-r from-pop-purple to-pop-pink font-semibold text-sm overflow-hidden">
+                        <span class="relative z-10">Mua ngay</span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-pop-pink to-pop-purple opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="lg:hidden w-10 h-10 flex items-center justify-center rounded-lg glass">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="lg:hidden hidden glass-dark">
+            <div class="px-4 py-6 space-y-4">
+                <a href="#products" class="block text-lg font-medium py-2">Sản phẩm</a>
+                <a href="#features" class="block text-lg font-medium py-2">Tính năng</a>
+                <a href="#gallery" class="block text-lg font-medium py-2">Bộ sưu tập</a>
+                <a href="#specs" class="block text-lg font-medium py-2">Thông số</a>
+                <a href="#buy" class="block w-full text-center py-3 rounded-full bg-gradient-to-r from-pop-purple to-pop-pink font-semibold">Mua ngay</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="relative pt-28 pb-16 gradient-bg noise overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-20 left-10 w-72 h-72 bg-pop-purple/30 rounded-full blur-[100px] animate-pulse-slow"></div>
+        <div class="absolute bottom-20 right-10 w-96 h-96 bg-pop-pink/20 rounded-full blur-[120px] animate-pulse-slow delay-1000"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] border border-white/5 rounded-full animate-spin-slow"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] border border-white/5 rounded-full animate-spin-slow" style="animation-direction: reverse;"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                <!-- Text Content -->
+                <div class="text-center lg:text-left space-y-5">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm font-medium text-pop-purple animate-slide-down">
+                        <span class="w-2 h-2 rounded-full bg-pop-mint animate-pulse"></span>
+                        Logitech Official Store
+                    </div>
+
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                        <span class="block">Start with</span>
+                        <span class="gradient-text">a POP</span>
+                    </h1>
+
+                    <p class="text-base text-gray-400 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                        Thêm điểm nhấn vào bàn làm việc với <span class="text-white font-medium">Bộ đôi POP Icon Combo</span> — bàn phím cơ và chuột không dây với thiết kế retro, màu sắc rực rỡ và phím emoji có thể tùy chỉnh.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+                        <a href="#buy" class="group relative inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-pop-purple to-pop-pink font-semibold text-lg overflow-hidden transition-transform hover:scale-105">
+                            <span class="relative z-10">Khám phá ngay</span>
+                            <svg class="relative z-10 w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                            <div class="absolute inset-0 shimmer animate-shimmer"></div>
+                        </a>
+                        <a href="#video" class="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full glass font-semibold text-lg hover:bg-white/10 transition-colors">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white/20 transition-colors">
+                                <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M8 5v14l11-7z"/>
+                                </svg>
+                            </div>
+                            Xem video
+                        </a>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10">
+                        <div>
+                            <div class="text-2xl font-display font-bold gradient-text">3 năm</div>
+                            <div class="text-xs text-gray-500">Pin bàn phím</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-display font-bold gradient-text">5 màu</div>
+                            <div class="text-xs text-gray-500">Tùy chọn</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl font-display font-bold gradient-text">4 phím</div>
+                            <div class="text-xs text-gray-500">Emoji riêng</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Image -->
+                <div class="relative">
+                    <div class="relative z-10 animate-float">
+                        <img src="https://w.ladicdn.com/s850x850/67039600e73db90074ad7885/keyboard-20241010072016-wq0nc.png"
+                             alt="POP Keys Keyboard"
+                             class="w-full max-w-md mx-auto drop-shadow-2xl">
+                    </div>
+                    <!-- Floating badges -->
+                    <div class="absolute top-10 right-0 animate-bounce-soft">
+                        <div class="glass rounded-2xl px-4 py-3 flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pop-mint to-emerald-400 flex items-center justify-center">
+                                <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold">Bluetooth</div>
+                                <div class="text-xs text-gray-400">3 thiết bị</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="absolute bottom-20 -left-4 animate-bounce-soft delay-500">
+                        <div class="glass rounded-2xl px-4 py-3 flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-pop-yellow to-orange-400 flex items-center justify-center">
+                                <span class="text-xl">😊</span>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold">Emoji Keys</div>
+                                <div class="text-xs text-gray-400">Tùy chỉnh</div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Glow effect -->
+                    <div class="absolute inset-0 -z-10">
+                        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-80 h-80 bg-pop-purple/30 rounded-full blur-[80px]"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========== MARQUEE SECTION ========== -->
+    <section class="py-6 bg-gradient-to-r from-pop-purple via-pop-pink to-pop-purple overflow-hidden">
+        <div class="flex animate-marquee whitespace-nowrap">
+            <span class="mx-8 text-lg font-semibold">✨ Thiết kế Retro</span>
+            <span class="mx-8 text-lg font-semibold">🎨 5 Màu sắc tuyệt đẹp</span>
+            <span class="mx-8 text-lg font-semibold">⌨️ Phím cơ Brown Tactile</span>
+            <span class="mx-8 text-lg font-semibold">🔋 Pin 3 năm</span>
+            <span class="mx-8 text-lg font-semibold">📱 Kết nối 3 thiết bị</span>
+            <span class="mx-8 text-lg font-semibold">🌱 Thân thiện môi trường</span>
+            <span class="mx-8 text-lg font-semibold">✨ Thiết kế Retro</span>
+            <span class="mx-8 text-lg font-semibold">🎨 5 Màu sắc tuyệt đẹp</span>
+            <span class="mx-8 text-lg font-semibold">⌨️ Phím cơ Brown Tactile</span>
+            <span class="mx-8 text-lg font-semibold">🔋 Pin 3 năm</span>
+            <span class="mx-8 text-lg font-semibold">📱 Kết nối 3 thiết bị</span>
+            <span class="mx-8 text-lg font-semibold">🌱 Thân thiện môi trường</span>
+        </div>
+    </section>
+
+    <!-- ========== VIDEO SECTION ========== -->
+    <section id="video" class="py-24 bg-dark relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-pop-purple/10 via-transparent to-transparent"></div>
+
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal">
+                <div class="relative rounded-3xl overflow-hidden cursor-pointer group" onclick="openVideoModal()">
+                    <img src="https://w.ladicdn.com/s899x505/67039600e73db90074ad7885/thumb-16-9-copy-20241025091958-bwl4e.jpg"
+                         alt="Video thumbnail"
+                         class="w-full aspect-video object-cover transition-transform duration-700 group-hover:scale-105">
+
+                    <!-- Overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark/80 via-dark/20 to-transparent"></div>
+
+                    <!-- Play Button -->
+                    <div class="absolute inset-0 flex items-center justify-center">
+                        <div class="w-24 h-24 rounded-full bg-white/90 flex items-center justify-center group-hover:scale-110 transition-transform shadow-2xl">
+                            <svg class="w-10 h-10 text-pop-purple ml-1" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Caption -->
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <p class="text-lg font-semibold">Khám phá POP Icon Combo</p>
+                        <p class="text-sm text-gray-300">Xem video giới thiệu sản phẩm</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCTS SECTION ========== -->
+    <section id="products" class="py-24 bg-darker relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full glass text-sm font-medium text-pop-purple mb-4">Sản phẩm</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold mb-4">
+                    Bộ sưu tập <span class="gradient-text">POP Icon</span>
+                </h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    Lựa chọn hoàn hảo cho không gian làm việc của bạn
+                </p>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- POP Keys -->
+                <div class="reveal">
+                    <div class="glass rounded-3xl p-8 card-hover group">
+                        <div class="relative mb-6">
+                            <div class="flex items-center justify-center py-6">
+                                <img src="https://w.ladicdn.com/s850x850/67039600e73db90074ad7885/keyboard-20241010072016-wq0nc.png"
+                                     alt="POP Keys"
+                                     class="w-full max-w-xs object-contain transition-transform duration-500 group-hover:scale-110">
+                            </div>
+                            <!-- Badge -->
+                            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-pop-mint/20 text-pop-mint text-xs font-semibold">
+                                Bestseller
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div>
+                                <h3 class="font-display text-2xl font-bold mb-2">POP Keys</h3>
+                                <p class="text-gray-400">Bàn phím cơ không dây với thiết kế retro đặc trưng và 4 phím emoji có thể tùy chỉnh theo sở thích của bạn.</p>
+                            </div>
+
+                            <!-- Features -->
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-full bg-white/5 text-xs">Bluetooth</span>
+                                <span class="px-3 py-1 rounded-full bg-white/5 text-xs">Mechanical</span>
+                                <span class="px-3 py-1 rounded-full bg-white/5 text-xs">3 năm pin</span>
+                            </div>
+
+                            <!-- Price -->
+                            <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                                <div>
+                                    <span class="text-2xl font-bold text-pop-mint">1.990.000đ</span>
+                                    <span class="text-gray-500 line-through ml-2">2.490.000đ</span>
+                                </div>
+                                <button class="w-12 h-12 rounded-full bg-gradient-to-r from-pop-purple to-pop-pink flex items-center justify-center hover:scale-110 transition-transform">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- POP Mouse -->
+                <div class="reveal">
+                    <div class="glass rounded-3xl p-8 card-hover group">
+                        <div class="relative mb-6">
+                            <div class="flex items-center justify-center py-6">
+                                <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/mouse-02-20241010072048-wellb.png"
+                                     alt="POP Mouse"
+                                     class="w-full max-w-xs object-contain transition-transform duration-500 group-hover:scale-110">
+                            </div>
+                            <!-- Badge -->
+                            <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-pop-pink/20 text-pop-pink text-xs font-semibold">
+                                -25%
+                            </div>
+                        </div>
+
+                        <div class="space-y-4">
+                            <div>
+                                <h3 class="font-display text-2xl font-bold mb-2">POP Mouse</h3>
+                                <p class="text-gray-400">Chuột không dây thời trang với nút emoji độc đáo, thiết kế công thái học và độ chính xác cao.</p>
+                            </div>
+
+                            <!-- Features -->
+                            <div class="flex flex-wrap gap-2">
+                                <span class="px-3 py-1 rounded-full bg-white/5 text-xs">4000 DPI</span>
+                                <span class="px-3 py-1 rounded-full bg-white/5 text-xs">Silent Click</span>
+                                <span class="px-3 py-1 rounded-full bg-white/5 text-xs">2 năm pin</span>
+                            </div>
+
+                            <!-- Price -->
+                            <div class="flex items-center justify-between pt-4 border-t border-white/10">
+                                <div>
+                                    <span class="text-2xl font-bold text-pop-mint">890.000đ</span>
+                                    <span class="text-gray-500 line-through ml-2">1.190.000đ</span>
+                                </div>
+                                <button class="w-12 h-12 rounded-full bg-gradient-to-r from-pop-purple to-pop-pink flex items-center justify-center hover:scale-110 transition-transform">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FEATURES SECTION ========== -->
+    <section id="features" class="py-24 bg-dark relative overflow-hidden">
+        <!-- Background decoration -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-pop-purple/10 rounded-full blur-[150px]"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-pop-pink/10 rounded-full blur-[150px]"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full glass text-sm font-medium text-pop-pink mb-4">Tính năng</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold mb-4">
+                    Tại sao chọn <span class="gradient-text">POP Icon?</span>
+                </h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    Công nghệ tiên tiến kết hợp thiết kế độc đáo
+                </p>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Feature 1 - Bluetooth -->
+                <div class="reveal">
+                    <div class="glass rounded-2xl p-6 h-full card-hover text-center">
+                        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-pop-blue to-pop-purple flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold mb-2">Kết nối thông minh</h3>
+                        <p class="text-gray-400 text-sm">Bluetooth kết nối 3 thiết bị, chuyển đổi nhanh chóng với Easy-Switch</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 - Pin -->
+                <div class="reveal">
+                    <div class="glass rounded-2xl p-6 h-full card-hover text-center">
+                        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-pop-mint to-emerald-500 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold mb-2">Pin siêu bền</h3>
+                        <p class="text-gray-400 text-sm">Lên đến 3 năm sử dụng với bàn phím, 2 năm với chuột</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 - Mechanical -->
+                <div class="reveal">
+                    <div class="glass rounded-2xl p-6 h-full card-hover text-center">
+                        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-pop-yellow to-orange-500 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold mb-2">Công tắc cơ</h3>
+                        <p class="text-gray-400 text-sm">Brown Tactile switch cho cảm giác gõ phím mượt mà</p>
+                    </div>
+                </div>
+
+                <!-- Feature 4 - Emoji -->
+                <div class="reveal">
+                    <div class="glass rounded-2xl p-6 h-full card-hover text-center">
+                        <div class="w-16 h-16 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-pop-pink to-rose-500 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-lg font-bold mb-2">Phím Emoji</h3>
+                        <p class="text-gray-400 text-sm">4 phím emoji có thể hoán đổi và tùy chỉnh</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Features -->
+            <div class="mt-16 grid md:grid-cols-2 gap-8 reveal">
+                <div class="glass rounded-3xl p-8 flex items-center gap-6">
+                    <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-pop-purple to-pop-pink flex items-center justify-center shrink-0">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="font-display text-xl font-bold mb-2">Tương thích đa nền tảng</h3>
+                        <p class="text-gray-400">Hoạt động hoàn hảo với Windows, macOS, Chrome OS, Android và iOS</p>
+                    </div>
+                </div>
+
+                <div class="glass rounded-3xl p-8 flex items-center gap-6">
+                    <div class="w-20 h-20 rounded-2xl bg-gradient-to-br from-pop-mint to-emerald-400 flex items-center justify-center shrink-0">
+                        <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="font-display text-xl font-bold mb-2">Phần mềm Logi Options+</h3>
+                        <p class="text-gray-400">Tùy chỉnh phím, emoji và cài đặt theo ý muốn của bạn</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY SECTION ========== -->
+    <section id="gallery" class="py-24 bg-darker">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full glass text-sm font-medium text-pop-mint mb-4">Bộ sưu tập</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold mb-4">
+                    Góc nhìn <span class="gradient-text">đa chiều</span>
+                </h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    Khám phá vẻ đẹp của POP Icon trong mọi khoảnh khắc
+                </p>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 reveal">
+                <div class="col-span-2 row-span-2 group overflow-hidden rounded-3xl cursor-pointer gallery-item relative" onclick="openGallery(0)">
+                    <img src="https://w.ladicdn.com/s900x950/67039600e73db90074ad7885/story-04-20241020033444-0hjrz.jpg"
+                         alt="Clinique Smart & POP ICON Combo"
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-12 h-12 rounded-full bg-white/0 group-hover:bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-50 group-hover:scale-100">
+                            <svg class="w-6 h-6 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-2xl cursor-pointer gallery-item relative" onclick="openGallery(1)">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/1-20241104051545-stlw7.jpg"
+                         alt="POP Keys Mint"
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-full bg-white/0 group-hover:bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-50 group-hover:scale-100">
+                            <svg class="w-5 h-5 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-2xl cursor-pointer gallery-item relative" onclick="openGallery(2)">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/5-20241104051546-wtxhd.jpg"
+                         alt="POP Keys Purple"
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-full bg-white/0 group-hover:bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-50 group-hover:scale-100">
+                            <svg class="w-5 h-5 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-2xl cursor-pointer gallery-item relative" onclick="openGallery(3)">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/4-20241104051545-4gowf.jpg"
+                         alt="POP Keys Pink"
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-full bg-white/0 group-hover:bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-50 group-hover:scale-100">
+                            <svg class="w-5 h-5 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-2xl cursor-pointer gallery-item relative" onclick="openGallery(4)">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/8-20241104051546-g1wuw.jpg"
+                         alt="POP Keys Peach"
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-full bg-white/0 group-hover:bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-50 group-hover:scale-100">
+                            <svg class="w-5 h-5 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- More gallery items -->
+            <div class="grid grid-cols-3 gap-4 mt-4 reveal">
+                <div class="group overflow-hidden rounded-2xl aspect-video cursor-pointer gallery-item relative" onclick="openGallery(5)">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/3-20241104051545-fzzkn.jpg"
+                         alt="POP Keys Graphite"
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-full bg-white/0 group-hover:bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-50 group-hover:scale-100">
+                            <svg class="w-5 h-5 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-2xl aspect-video cursor-pointer gallery-item relative" onclick="openGallery(6)">
+                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/6-20241104051546-pvhy8.jpg"
+                         alt="POP Mouse Collection"
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-full bg-white/0 group-hover:bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-50 group-hover:scale-100">
+                            <svg class="w-5 h-5 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="group overflow-hidden rounded-2xl aspect-video cursor-pointer gallery-item relative" onclick="openGallery(7)">
+                    <img src="https://w.ladicdn.com/s400x400/67039600e73db90074ad7885/square-8-20241025093121-llosf.jpg"
+                         alt="Lifestyle"
+                         class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">
+                        <div class="w-10 h-10 rounded-full bg-white/0 group-hover:bg-white/90 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all scale-50 group-hover:scale-100">
+                            <svg class="w-5 h-5 text-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== LOGITECH x CLINIQUE SECTION ========== -->
+    <section id="colors" class="py-24 bg-dark relative overflow-hidden">
+        <!-- Animated background -->
+        <div class="absolute inset-0">
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-pop-purple/10 blob"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full bg-gradient-to-r from-pop-purple to-pop-pink text-sm font-medium text-white mb-4">Logitech × Clinique</span>
+                <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">
+                    Bộ bí quyết Lifestyle dành cho<br><span class="gradient-text">Work Newbies</span>
+                </h2>
+                <p class="text-gray-400 text-lg max-w-3xl mx-auto leading-relaxed">
+                    ✨ Câu chuyện của những khởi đầu <span class="text-white font-semibold">Smart from START</span> - cùng Clinique & Logitech
+                </p>
+            </div>
+
+            <!-- Story Content -->
+            <div class="grid lg:grid-cols-2 gap-12 mb-16 reveal">
+                <div class="space-y-6">
+                    <div class="glass rounded-2xl p-6">
+                        <p class="text-gray-300 leading-relaxed">
+                            Những ngày đầu tiên luôn là thách thức, nhưng cũng là thời điểm tuyệt vời để khám phá và thể hiện chính mình. Và điều đó bắt đầu từ việc bạn chọn cách khởi đầu như thế nào.
+                        </p>
+                    </div>
+                    <div class="glass rounded-2xl p-6 border-l-4 border-pop-pink">
+                        <p class="text-white leading-relaxed">
+                            Hãy để mỗi bước đi trong sự nghiệp của bạn là một <span class="text-pop-pink font-semibold">tuyên ngôn về bản thân</span>, và mỗi thử thách là một cơ hội để tỏa sáng. Điều tuyệt mĩ có thể đến ngay từ ngày đầu tiên.
+                        </p>
+                    </div>
+                </div>
+                <div class="relative">
+                    <img src="https://w.ladicdn.com/s900x950/67039600e73db90074ad7885/story-04-20241020033444-0hjrz.jpg"
+                         alt="Start with a POP"
+                         class="w-full rounded-3xl shadow-2xl">
+                    <div class="absolute -bottom-4 -right-4 glass rounded-2xl px-6 py-4">
+                        <p class="font-display font-bold text-lg gradient-text">#StartwithaPOP</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Start with a POP Message -->
+            <div class="text-center mb-16 reveal">
+                <div class="inline-block glass rounded-3xl p-8 md:p-10 max-w-4xl">
+                    <h3 class="font-display text-2xl md:text-3xl font-bold mb-4 gradient-text">#StartwithaPOP với Logitech & Clinique</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Không chỉ là một thông điệp, mà còn là lời kêu gọi hãy <span class="text-white font-semibold">tự tin thể hiện bản thân</span>, tự do sáng tạo và không ngại bứt phá giới hạn. Mỗi sản phẩm trong bộ sưu tập này đều được thiết kế để giúp bạn vượt qua thử thách, trở thành chính mình và tỏa sáng trong mọi tình huống.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Product Combinations Grid -->
+            <div class="mb-16 reveal">
+                <h3 class="font-display text-2xl font-bold text-center mb-10">Bộ sưu tập phối màu độc quyền</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Combo 1: Pink/Peach + Cheek POP -->
+                    <div class="glass rounded-3xl overflow-hidden group card-hover">
+                        <div class="aspect-square relative">
+                            <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/1-20241104051545-stlw7.jpg"
+                                 alt="Cheek POP Collection"
+                                 class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                            <div class="absolute top-4 right-4">
+                                <span class="px-3 py-1 rounded-full bg-pop-pink text-white text-xs font-bold">HOT</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="w-4 h-4 rounded-full bg-pink-400"></span>
+                                <span class="w-4 h-4 rounded-full bg-orange-400"></span>
+                            </div>
+                            <h4 class="font-display text-xl font-bold mb-2">Cheek POP + POP ICON</h4>
+                            <p class="text-gray-400 text-sm mb-3">Clinique Cheek POP màu Ginger & Peach kết hợp Logitech POP ICON COMBO điểm nhấn hồng, cam</p>
+                            <p class="text-pop-pink font-semibold text-sm">Bắt đầu mọi thứ theo cách bạn muốn</p>
+                        </div>
+                    </div>
+
+                    <!-- Combo 2: Purple + Smart Serum -->
+                    <div class="glass rounded-3xl overflow-hidden group card-hover">
+                        <div class="aspect-square relative">
+                            <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/5-20241104051546-wtxhd.jpg"
+                                 alt="Smart Serum Collection"
+                                 class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                            <div class="absolute top-4 right-4">
+                                <span class="px-3 py-1 rounded-full bg-pop-purple text-white text-xs font-bold">SMART</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="w-4 h-4 rounded-full bg-purple-400"></span>
+                            </div>
+                            <h4 class="font-display text-xl font-bold mb-2">Smart Serum + POP ICON</h4>
+                            <p class="text-gray-400 text-sm mb-3">Clinique Smart Serum kết hợp POP ICON COMBO màu tím</p>
+                            <p class="text-pop-purple font-semibold text-sm">"Smart from Start" - Thông minh từ khởi đầu</p>
+                        </div>
+                    </div>
+
+                    <!-- Combo 3: Black Honey + Graphite -->
+                    <div class="glass rounded-3xl overflow-hidden group card-hover">
+                        <div class="aspect-square relative">
+                            <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/3-20241104051545-fzzkn.jpg"
+                                 alt="Black Honey Collection"
+                                 class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+                            <div class="absolute top-4 right-4">
+                                <span class="px-3 py-1 rounded-full bg-gray-700 text-white text-xs font-bold">ICONIC</span>
+                            </div>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex items-center gap-2 mb-3">
+                                <span class="w-4 h-4 rounded-full bg-gray-800 border border-gray-600"></span>
+                            </div>
+                            <h4 class="font-display text-xl font-bold mb-2">Black Honey + Graphite</h4>
+                            <p class="text-gray-400 text-sm mb-3">Clinique Black Honey - cây son huyền thoại bán chạy nhất thế giới kết hợp POP ICON COMBO Graphite</p>
+                            <p class="text-gray-300 font-semibold text-sm">Không cần chờ đợi sự xuất sắc</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Partnership -->
+            <div class="reveal">
+                <div class="glass rounded-3xl p-8 md:p-12">
+                    <div class="grid lg:grid-cols-5 gap-8 items-center">
+                        <div class="lg:col-span-3">
+                            <div class="flex items-center gap-4 mb-6">
+                                <span class="font-display text-3xl font-bold">LOGITECH</span>
+                                <span class="text-pop-pink text-3xl font-bold">×</span>
+                                <span class="font-display text-3xl font-bold">CLINIQUE</span>
+                            </div>
+                            <p class="text-gray-300 leading-relaxed mb-6">
+                                <span class="text-white font-semibold">Clinique</span>, một thương hiệu mỹ phẩm cao cấp và uy tín của Mỹ, thuộc công ty Estée Lauder đã cùng với <span class="text-white font-semibold">Logitech</span> đưa ra các hoạt động thương hiệu xuyên suốt trong chiến dịch POP ICON KEYS.
+                            </p>
+                            <p class="text-gray-300 leading-relaxed mb-6">
+                                Đặc biệt, hai thương hiệu đưa đến các câu chuyện về sự phối hợp đặc sắc về <span class="text-pop-pink">màu sắc</span> và <span class="text-pop-purple">thông điệp</span> dành cho các <span class="text-white font-semibold">"work newbies"</span> - những người mới bước vào hành trình sự nghiệp.
+                            </p>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-4 py-2 rounded-full bg-pop-pink/20 text-pop-pink text-sm font-medium">Cheek POP</span>
+                                <span class="px-4 py-2 rounded-full bg-pop-purple/20 text-pop-purple text-sm font-medium">Smart Serum</span>
+                                <span class="px-4 py-2 rounded-full bg-gray-700/50 text-gray-300 text-sm font-medium">Black Honey</span>
+                                <span class="px-4 py-2 rounded-full bg-pop-coral/20 text-pop-coral text-sm font-medium">POP ICON COMBO</span>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-2">
+                            <div class="grid grid-cols-2 gap-4">
+                                <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/4-20241104051545-4gowf.jpg"
+                                     alt="Collection 1"
+                                     class="w-full aspect-square object-cover rounded-2xl">
+                                <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/8-20241104051546-g1wuw.jpg"
+                                     alt="Collection 2"
+                                     class="w-full aspect-square object-cover rounded-2xl">
+                                <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/6-20241104051546-pvhy8.jpg"
+                                     alt="Collection 3"
+                                     class="w-full aspect-square object-cover rounded-2xl">
+                                <div class="w-full aspect-square rounded-2xl bg-gradient-to-br from-pop-purple to-pop-pink flex items-center justify-center">
+                                    <div class="text-center">
+                                        <p class="font-display text-2xl font-bold">#Start</p>
+                                        <p class="font-display text-2xl font-bold">withaPOP</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ECO SECTION ========== -->
+    <section id="eco" class="py-24 bg-gradient-to-b from-darker to-dark relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Text Content -->
+                <div class="reveal">
+                    <span class="inline-block px-4 py-1.5 rounded-full bg-pop-mint/10 text-pop-mint text-sm font-medium mb-6">🌱 Bền vững</span>
+                    <h2 class="font-display text-4xl sm:text-5xl font-bold mb-6">
+                        Thiết kế vì <span class="text-pop-mint">hành tinh</span>
+                    </h2>
+                    <p class="text-gray-400 text-lg mb-8 leading-relaxed">
+                        POP Icon Combo được tạo ra với cam kết bảo vệ môi trường. Sử dụng nhựa tái chế từ thiết bị điện tử cũ và vật liệu có nguồn gốc bền vững, sản phẩm được chứng nhận trung hòa carbon.
+                    </p>
+
+                    <!-- Eco badges -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="glass rounded-2xl p-4 flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-pop-mint/10 flex items-center justify-center shrink-0">
+                                <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-duoc-chung-nhan-trung-hoa-carbon-20241007085150-o_jnq.webp" alt="Carbon Neutral" class="w-8 h-8">
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Trung hòa Carbon</p>
+                                <p class="text-xs text-gray-500">Được chứng nhận</p>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-4 flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-pop-mint/10 flex items-center justify-center shrink-0">
+                                <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-nhua-tai-che-20241007085150-tjjvy.webp" alt="Recycled" class="w-8 h-8">
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Nhựa tái chế</p>
+                                <p class="text-xs text-gray-500">Từ e-waste</p>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-4 flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-pop-mint/10 flex items-center justify-center shrink-0">
+                                <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-dong-goi-co-trach-nhiem-20241007085150-tznhm.webp" alt="Packaging" class="w-8 h-8">
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Đóng gói xanh</p>
+                                <p class="text-xs text-gray-500">FSC certified</p>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-4 flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-xl bg-pop-mint/10 flex items-center justify-center shrink-0">
+                                <img src="https://w.ladicdn.com/67039600e73db90074ad7885/bieu-tuong-nhom-co-ham-luong-carbon-thap-20241007085150-vkoaq.webp" alt="Low Carbon" class="w-8 h-8">
+                            </div>
+                            <div>
+                                <p class="font-semibold text-sm">Nhôm carbon thấp</p>
+                                <p class="text-xs text-gray-500">Bền vững</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Image -->
+                <div class="reveal">
+                    <div class="relative">
+                        <img src="https://w.ladicdn.com/s950x850/67039600e73db90074ad7885/picture1-20241007082247-k5zts.png"
+                             alt="Eco Design"
+                             class="w-full rounded-3xl">
+                        <!-- Decorative elements -->
+                        <div class="absolute -top-4 -right-4 w-24 h-24 bg-pop-mint/20 rounded-full blur-2xl"></div>
+                        <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-pop-mint/10 rounded-full blur-2xl"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SPECS SECTION ========== -->
+    <section id="specs" class="py-24 bg-dark relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="inline-block px-4 py-1.5 rounded-full glass text-sm font-medium text-pop-coral mb-4">Thông số</span>
+                <h2 class="font-display text-4xl sm:text-5xl font-bold mb-4">
+                    Thông số <span class="gradient-text">kỹ thuật</span>
+                </h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">
+                    Công nghệ tiên tiến trong thiết kế nhỏ gọn
+                </p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex justify-center gap-4 mb-12 reveal">
+                <button class="tab-btn active px-8 py-3 rounded-full font-semibold transition-all" data-tab="keyboard">
+                    POP Keys
+                </button>
+                <button class="tab-btn px-8 py-3 rounded-full font-semibold glass hover:bg-white/10 transition-all" data-tab="mouse">
+                    POP Mouse
+                </button>
+            </div>
+
+            <!-- Tab Content -->
+            <div class="reveal">
+                <!-- Keyboard Specs -->
+                <div id="keyboard-tab" class="tab-content">
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Kích thước</p>
+                                <p class="font-display font-bold text-lg">321 x 138 x 35 mm</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-purple/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-purple" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Trọng lượng</p>
+                                <p class="font-display font-bold text-lg">780g (có pin)</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-pink/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Loại Switch</p>
+                                <p class="font-display font-bold text-lg">Brown Tactile</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-yellow/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Kết nối</p>
+                                <p class="font-display font-bold text-lg">Bluetooth, Logi Bolt</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-blue/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Pin</p>
+                                <p class="font-display font-bold text-lg">2 pin AAA (3 năm)</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-mint/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-mint" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Số phím</p>
+                                <p class="font-display font-bold text-lg">75 + 4 emoji</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-coral/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-coral" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mouse Specs -->
+                <div id="mouse-tab" class="tab-content hidden">
+                    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Kích thước</p>
+                                <p class="font-display font-bold text-lg">108 x 59 x 35 mm</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-purple/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-purple" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Trọng lượng</p>
+                                <p class="font-display font-bold text-lg">83g (có pin)</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-pink/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">DPI</p>
+                                <p class="font-display font-bold text-lg">1000 - 4000</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-yellow/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Kết nối</p>
+                                <p class="font-display font-bold text-lg">Bluetooth, Logi Bolt</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-blue/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Pin</p>
+                                <p class="font-display font-bold text-lg">1 pin AA (2 năm)</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-mint/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-mint" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="glass rounded-2xl p-6 flex items-center justify-between">
+                            <div>
+                                <p class="text-sm text-gray-400 mb-1">Số nút</p>
+                                <p class="font-display font-bold text-lg">4 nút + Scroll</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-pop-coral/10 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-coral" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 15l-2 5L9 9l11 4-5 2zm0 0l5 5M7.188 2.239l.777 2.897M5.136 7.965l-2.898-.777M13.95 4.05l-2.122 2.122m-5.657 5.656l-2.12 2.122"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CTA SECTION ========== -->
+    <section id="buy" class="py-24 relative overflow-hidden">
+        <!-- Gradient Background -->
+        <div class="absolute inset-0 bg-gradient-to-br from-pop-purple via-pop-pink to-pop-coral opacity-90"></div>
+        <div class="absolute inset-0 noise"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 reveal">
+                <h2 class="font-display text-4xl sm:text-5xl font-bold mb-4">
+                    Sẵn sàng <span class="text-pop-yellow">POP up</span> bàn làm việc?
+                </h2>
+                <p class="text-xl text-white/80">
+                    Đặt hàng ngay hôm nay và nhận ưu đãi combo độc quyền!
+                </p>
+            </div>
+
+            <!-- Combo Card -->
+            <div class="max-w-4xl mx-auto reveal">
+                <div class="bg-white/10 backdrop-blur-xl rounded-3xl p-8 border border-white/20">
+                    <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+                        <!-- Products -->
+                        <div class="flex flex-col sm:flex-row items-center gap-6">
+                            <div class="text-center">
+                                <div class="w-32 h-32 mb-3">
+                                    <img src="https://w.ladicdn.com/s850x850/67039600e73db90074ad7885/keyboard-20241010072016-wq0nc.png"
+                                         alt="POP Keys"
+                                         class="w-full h-full object-contain">
+                                </div>
+                                <p class="font-semibold">POP Keys</p>
+                                <p class="text-lg font-bold">1.990.000đ</p>
+                            </div>
+
+                            <span class="text-4xl font-bold text-white/50">+</span>
+
+                            <div class="text-center">
+                                <div class="w-32 h-32 mb-3">
+                                    <img src="https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/mouse-02-20241010072048-wellb.png"
+                                         alt="POP Mouse"
+                                         class="w-full h-full object-contain">
+                                </div>
+                                <p class="font-semibold">POP Mouse</p>
+                                <p class="text-lg font-bold">890.000đ</p>
+                            </div>
+                        </div>
+
+                        <!-- Price -->
+                        <div class="text-center lg:text-right">
+                            <div class="inline-block bg-pop-yellow text-dark px-4 py-1 rounded-full text-sm font-bold mb-3">
+                                TIẾT KIỆM 576.000đ
+                            </div>
+                            <p class="text-gray-300 line-through text-lg">2.880.000đ</p>
+                            <p class="text-5xl font-display font-bold text-white mb-4">2.304.000đ</p>
+                            <a href="#contact" class="inline-flex items-center gap-2 px-8 py-4 bg-white text-dark rounded-full font-bold text-lg hover:bg-pop-yellow transition-colors">
+                                Mua Combo ngay
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Trust badges -->
+            <div class="flex flex-wrap justify-center gap-8 mt-12 reveal">
+                <div class="flex items-center gap-2 text-white/80">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span>Miễn phí vận chuyển</span>
+                </div>
+                <div class="flex items-center gap-2 text-white/80">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span>Bảo hành 24 tháng</span>
+                </div>
+                <div class="flex items-center gap-2 text-white/80">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                    </svg>
+                    <span>Đổi trả 30 ngày</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="py-24 bg-darker">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <!-- Info -->
+                <div class="reveal">
+                    <span class="inline-block px-4 py-1.5 rounded-full glass text-sm font-medium text-pop-purple mb-6">Liên hệ</span>
+                    <h2 class="font-display text-4xl sm:text-5xl font-bold mb-6">
+                        Chúng tôi luôn <span class="gradient-text">sẵn sàng</span> hỗ trợ
+                    </h2>
+                    <p class="text-gray-400 text-lg mb-10">
+                        Có câu hỏi về sản phẩm? Đội ngũ hỗ trợ của chúng tôi sẵn sàng giúp đỡ bạn 24/7.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-pop-purple/20 to-pop-pink/20 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-purple" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-400">Hotline</p>
+                                <p class="text-xl font-semibold">1900 1234</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-pop-mint/20 to-emerald-500/20 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-mint" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-400">Email</p>
+                                <p class="text-xl font-semibold">support@popiconcombo.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4">
+                            <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-pop-yellow/20 to-orange-500/20 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-pop-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-400">Địa chỉ</p>
+                                <p class="text-xl font-semibold">123 Nguyễn Huệ, Q.1, TP.HCM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="reveal">
+                    <form id="contactForm" class="glass rounded-3xl p-8">
+                        <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <input type="text" name="name" placeholder="Họ và tên *" required
+                                       class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 focus:border-pop-purple focus:outline-none transition-colors placeholder-gray-500">
+                            </div>
+                            <div>
+                                <input type="tel" name="phone" placeholder="Số điện thoại *" required
+                                       class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 focus:border-pop-purple focus:outline-none transition-colors placeholder-gray-500">
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <input type="email" name="email" placeholder="Email *" required
+                                   class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 focus:border-pop-purple focus:outline-none transition-colors placeholder-gray-500">
+                        </div>
+
+                        <div class="mb-4">
+                            <select name="product" class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 focus:border-pop-purple focus:outline-none transition-colors text-gray-400">
+                                <option value="">Chọn sản phẩm quan tâm</option>
+                                <option value="combo">POP Icon Combo</option>
+                                <option value="keys">POP Keys</option>
+                                <option value="mouse">POP Mouse</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-6">
+                            <textarea name="message" rows="4" placeholder="Nội dung tin nhắn"
+                                      class="w-full px-5 py-4 rounded-xl bg-white/5 border border-white/10 focus:border-pop-purple focus:outline-none transition-colors placeholder-gray-500 resize-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 rounded-xl bg-gradient-to-r from-pop-purple to-pop-pink font-bold text-lg hover:opacity-90 transition-opacity">
+                            Gửi tin nhắn
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-dark border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+                <!-- Brand -->
+                <div class="col-span-2 md:col-span-1">
+                    <a href="#" class="inline-block mb-6">
+                        <img src="https://w.ladicdn.com/s500x350/67039600e73db90074ad7885/logo-20241007080722-yufbo.png"
+                             alt="Logitech"
+                             class="h-10 brightness-0 invert">
+                    </a>
+                    <p class="text-gray-400 text-sm mb-6">
+                        Thêm màu sắc và cá tính vào không gian làm việc với bộ đôi bàn phím và chuột thời trang nhất.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-10 h-10 rounded-xl glass flex items-center justify-center hover:bg-pop-purple/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl glass flex items-center justify-center hover:bg-pop-pink/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl glass flex items-center justify-center hover:bg-red-500/20 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links -->
+                <div>
+                    <h4 class="font-display font-bold mb-4">Sản phẩm</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">POP Keys</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">POP Mouse</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">POP Combo</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Phụ kiện</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold mb-4">Hỗ trợ</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Hướng dẫn sử dụng</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Bảo hành</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Liên hệ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold mb-4">Công ty</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Về chúng tôi</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Tuyển dụng</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Đối tác</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p class="text-gray-500 text-sm">
+                    © 2024 POP Icon Combo. Tất cả quyền được bảo lưu.
+                </p>
+                <div class="flex gap-6">
+                    <a href="#" class="text-gray-500 hover:text-white text-sm transition-colors">Chính sách bảo mật</a>
+                    <a href="#" class="text-gray-500 hover:text-white text-sm transition-colors">Điều khoản sử dụng</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== VIDEO MODAL ========== -->
+    <div id="videoModal" class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/90 backdrop-blur-sm">
+        <div class="relative w-full max-w-5xl mx-4">
+            <button onclick="closeVideoModal()" class="absolute -top-12 right-0 text-white hover:text-pop-pink transition-colors">
+                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+            <div class="aspect-video rounded-2xl overflow-hidden">
+                <iframe id="videoIframe" class="w-full h-full" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== GALLERY LIGHTBOX MODAL ========== -->
+    <div id="galleryModal" class="fixed inset-0 z-[9999] hidden items-center justify-center bg-black/95 backdrop-blur-sm">
+        <!-- Close button -->
+        <button onclick="closeGallery()" class="absolute top-4 right-4 text-white/80 hover:text-white transition-colors z-10">
+            <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+        </button>
+
+        <!-- Previous button -->
+        <button onclick="prevGalleryImage()" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-all z-10">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+            </svg>
+        </button>
+
+        <!-- Next button -->
+        <button onclick="nextGalleryImage()" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white transition-all z-10">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+        </button>
+
+        <!-- Image container -->
+        <div class="relative w-full h-full flex items-center justify-center p-4 md:p-16">
+            <img id="galleryImage" src="" alt="Gallery" class="max-w-full max-h-full object-contain rounded-lg shadow-2xl transition-opacity duration-300">
+        </div>
+
+        <!-- Image counter -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 text-white/80 text-sm font-medium">
+            <span id="galleryCounter">1 / 8</span>
+        </div>
+    </div>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        // ===== Header scroll effect =====
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('glass-dark');
+            } else {
+                header.classList.remove('glass-dark');
+            }
+        });
+
+        // ===== Mobile menu =====
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // ===== Reveal animations on scroll =====
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // ===== Video modal =====
+        function openVideoModal() {
+            const modal = document.getElementById('videoModal');
+            const iframe = document.getElementById('videoIframe');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            iframe.src = 'https://www.youtube.com/embed/NMRrPzWRLfI?autoplay=1&rel=0';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeVideoModal() {
+            const modal = document.getElementById('videoModal');
+            const iframe = document.getElementById('videoIframe');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            iframe.src = '';
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('videoModal').addEventListener('click', (e) => {
+            if (e.target === e.currentTarget) closeVideoModal();
+        });
+
+        // ===== Gallery lightbox =====
+        const galleryImages = [
+            'https://w.ladicdn.com/s900x950/67039600e73db90074ad7885/story-04-20241020033444-0hjrz.jpg',
+            'https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/1-20241104051545-stlw7.jpg',
+            'https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/5-20241104051546-wtxhd.jpg',
+            'https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/4-20241104051545-4gowf.jpg',
+            'https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/8-20241104051546-g1wuw.jpg',
+            'https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/3-20241104051545-fzzkn.jpg',
+            'https://w.ladicdn.com/s600x600/67039600e73db90074ad7885/6-20241104051546-pvhy8.jpg',
+            'https://w.ladicdn.com/s400x400/67039600e73db90074ad7885/square-8-20241025093121-llosf.jpg'
+        ];
+        let currentGalleryIndex = 0;
+
+        function openGallery(index) {
+            currentGalleryIndex = index;
+            const modal = document.getElementById('galleryModal');
+            const img = document.getElementById('galleryImage');
+            const counter = document.getElementById('galleryCounter');
+
+            img.src = galleryImages[index];
+            counter.textContent = `${index + 1} / ${galleryImages.length}`;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeGallery() {
+            const modal = document.getElementById('galleryModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        function nextGalleryImage() {
+            currentGalleryIndex = (currentGalleryIndex + 1) % galleryImages.length;
+            updateGalleryImage();
+        }
+
+        function prevGalleryImage() {
+            currentGalleryIndex = (currentGalleryIndex - 1 + galleryImages.length) % galleryImages.length;
+            updateGalleryImage();
+        }
+
+        function updateGalleryImage() {
+            const img = document.getElementById('galleryImage');
+            const counter = document.getElementById('galleryCounter');
+            img.style.opacity = '0';
+            setTimeout(() => {
+                img.src = galleryImages[currentGalleryIndex];
+                img.style.opacity = '1';
+                counter.textContent = `${currentGalleryIndex + 1} / ${galleryImages.length}`;
+            }, 150);
+        }
+
+        // Gallery modal close on background click
+        document.getElementById('galleryModal').addEventListener('click', (e) => {
+            if (e.target === e.currentTarget || e.target.parentElement === e.currentTarget) closeGallery();
+        });
+
+        // Keyboard navigation for gallery
+        document.addEventListener('keydown', (e) => {
+            const galleryModal = document.getElementById('galleryModal');
+            if (!galleryModal.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeGallery();
+                if (e.key === 'ArrowRight') nextGalleryImage();
+                if (e.key === 'ArrowLeft') prevGalleryImage();
+            } else if (e.key === 'Escape') {
+                closeVideoModal();
+            }
+        });
+
+        // ===== Tabs =====
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active from all buttons
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                // Hide all tab contents
+                document.querySelectorAll('.tab-content').forEach(content => {
+                    content.classList.add('hidden');
+                });
+
+                // Show selected tab content
+                const tabId = btn.dataset.tab + '-tab';
+                document.getElementById(tabId).classList.remove('hidden');
+            });
+        });
+
+        // ===== Color selector =====
+        const colorCards = document.querySelectorAll('.color-card');
+        colorCards.forEach(card => {
+            card.addEventListener('click', () => {
+                colorCards.forEach(c => c.classList.remove('active'));
+                card.classList.add('active');
+            });
+        });
+
+        // ===== Contact form =====
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            // Simple validation
+            const form = e.target;
+            const name = form.querySelector('[name="name"]').value;
+            const phone = form.querySelector('[name="phone"]').value;
+            const email = form.querySelector('[name="email"]').value;
+
+            if (!name || !phone || !email) {
+                showNotification('Vui lòng điền đầy đủ thông tin bắt buộc!', 'error');
+                return;
+            }
+
+            // Simulate submission
+            const btn = form.querySelector('button[type="submit"]');
+            btn.disabled = true;
+            btn.innerHTML = '<svg class="animate-spin h-5 w-5 mx-auto" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>';
+
+            setTimeout(() => {
+                showNotification('Cảm ơn bạn! Chúng tôi sẽ liên hệ sớm nhất.', 'success');
+                form.reset();
+                btn.disabled = false;
+                btn.innerHTML = 'Gửi tin nhắn';
+            }, 1500);
+        });
+
+        // ===== Notification =====
+        function showNotification(message, type = 'info') {
+            const existing = document.querySelector('.notification');
+            if (existing) existing.remove();
+
+            const notification = document.createElement('div');
+            notification.className = `notification fixed top-24 right-4 z-[9999] px-6 py-4 rounded-2xl flex items-center gap-3 animate-slide-down ${
+                type === 'success' ? 'bg-pop-mint' : type === 'error' ? 'bg-red-500' : 'bg-pop-purple'
+            }`;
+            notification.innerHTML = `
+                <span class="text-white font-medium">${message}</span>
+                <button onclick="this.parentElement.remove()" class="text-white/80 hover:text-white">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            `;
+            document.body.appendChild(notification);
+
+            setTimeout(() => {
+                if (notification.parentNode) notification.remove();
+            }, 5000);
+        }
+
+        // ===== Smooth scroll for anchor links =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerHeight = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerHeight;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
